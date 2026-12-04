@@ -12,7 +12,7 @@ RUN useradd -m docker
 WORKDIR /home/docker/actions-runner
 
 RUN apt-get update -y && apt-get install -y --no-install-recommends \
-    curl ca-certificates git jq uidmap build-essential libssl-dev libffi-dev python3 python3-venv python3-dev python3-pip \
+    curl ca-certificates git jq uidmap build-essential libssl-dev libffi-dev python3 python3-venv python3-dev python3-pip sudo wget \
     && rm -rf /var/lib/apt/lists
 
 RUN <<EOF
